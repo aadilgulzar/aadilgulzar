@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aadil Gulzar Learning Hub — courses, competitive exam preparation, mentorship, career guidance and skill development.">
+  <meta name="theme-color" content="#101a35">
+  <title>Aadil Gulzar – Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#"><span class="brand-mark">AG</span><span>AADIL GULZAR<small>LEARNING HUB</small></span></a>
+  <button class="mobile-menu" id="menuToggle" aria-label="Open menu">☰</button>
+  <nav id="mainNav">
+    <a href="#explore">Explore</a><a href="#mentorship">Mentorship</a><a href="#teachers">Find a teacher</a><a href="#about">About</a>
+  </nav>
+  <div class="header-actions"><button class="btn btn-ghost" id="loginBtn">Log in</button><button class="btn btn-primary" id="joinBtn">Join free</button></div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> LEARN WITH DIRECTION. GROW WITH CONFIDENCE.</div>
+    <h1>Your next chapter<br><em>starts with learning.</em></h1>
+    <p>One hub for learning, competitive exam preparation, expert mentorship, career guidance and skills that move you forward.</p>
+    <div class="hero-actions"><a class="btn btn-primary btn-large" href="#explore">Explore learning <span>↗</span></a><button class="btn btn-outline btn-large" id="heroJoin">Join the community</button></div>
+    <div class="trust-line"><span>✓ Free learning resources</span><span>✓ Student & mentor community</span></div>
+  </div>
+  <div class="hero-art">
+    <div class="orb orb-one"></div><div class="orb orb-two"></div>
+    <div class="hero-panel">
+      <div class="panel-top"><span class="live-dot"></span> YOUR LEARNING SPACE <span class="panel-menu">•••</span></div>
+      <div class="panel-heading">Build your future,<br>one skill at a time.</div>
+      <div class="progress-row"><div class="progress-icon">✦</div><div><b>Learning paths</b><small>Find a path that fits your goals</small></div><span>→</span></div>
+      <div class="progress-row"><div class="progress-icon purple">◎</div><div><b>Mentor support</b><small>Learn with guidance</small></div><span>→</span></div>
+      <div class="progress-row"><div class="progress-icon gold">↗</div><div><b>Career readiness</b><small>Turn skills into opportunities</small></div><span>→</span></div>
+      <div class="panel-foot"><span>LEARN • PRACTISE • PROGRESS</span><b>AG / 01</b></div>
+    </div>
+    <div class="floating-note"><span>✧</span><div><b>Your goals matter.</b><small>Your journey, your pace.</small></div></div>
+  </div>
+</section>
+
+<section class="stats-strip"><div><b>01</b><span>Learn at your pace</span></div><div><b>02</b><span>Connect with mentors</span></div><div><b>03</b><span>Prepare for what's next</span></div><div><b>04</b><span>Keep growing</span></div></section>
+
+<section class="section" id="explore">
+  <div class="section-head"><div><div class="eyebrow">EXPLORE THE HUB</div><h2>Learning for every <em>next step.</em></h2></div><p>Discover resources and opportunities for school, competitive exams, professional growth and beyond.</p></div>
+  <div class="category-grid">
+    <a class="category-card navy" href="#courses"><span class="category-icon">✦</span><h3>School learning</h3><p>Pre-Nursery to Class 12, subject support and study resources.</p><span class="card-link">Explore learning ↗</span></a>
+    <a class="category-card lilac" href="#courses"><span class="category-icon">⌁</span><h3>Competitive exams</h3><p>Preparation resources for NEET, JEE, CUET and more.</p><span class="card-link">Start preparing ↗</span></a>
+    <a class="category-card cream" href="#mentorship"><span class="category-icon">◎</span><h3>Mentorship</h3><p>Get guidance, direction and support for your goals.</p><span class="card-link">Find guidance ↗</span></a>
+    <a class="category-card mint" href="#courses"><span class="category-icon">↗</span><h3>Skills & careers</h3><p>Build practical, communication and professional skills.</p><span class="card-link">Build your skills ↗</span></a>
+  </div>
+</section>
+
+<section class="section courses-section" id="courses">
+  <div class="section-head"><div><div class="eyebrow">THE LEARNING LIBRARY</div><h2>Find something worth <em>learning.</em></h2></div><div class="course-tools"><input id="courseSearch" type="search" placeholder="Search courses"><select id="categoryFilter"><option value="">All categories</option><option>School</option><option>Competitive Exams</option><option>Mentorship</option><option>Professional Skills</option><option>Career</option></select></div></div>
+  <div class="course-grid" id="courseGrid">
+    <article class="course-card"><div class="course-cover cover-blue"><span>FOUNDATIONS</span><b>Learn<br>with clarity.</b><i>01</i></div><div class="course-info"><div class="tag-row"><span>School</span><span class="free-tag">FREE</span></div><h3>Build strong learning foundations</h3><p>Study habits, concepts and confidence for learners.</p><button class="text-link" data-demo="This sample course will be replaced by your published lessons.">View learning ↗</button></div></article>
+    <article class="course-card"><div class="course-cover cover-violet"><span>EXAM PREP</span><b>Prepare.<br>Practise. Progress.</b><i>02</i></div><div class="course-info"><div class="tag-row"><span>Competitive Exams</span><span class="free-tag">FREE PREVIEW</span></div><h3>Competitive exam study centre</h3><p>Organise your preparation with focused resources.</p><button class="text-link" data-demo="Sample preview. Add your own NEET/JEE resources from the admin dashboard.">View learning ↗</button></div></article>
+    <article class="course-card"><div class="course-cover cover-gold"><span>PERSONAL GROWTH</span><b>Make your<br>next move.</b><i>03</i></div><div class="course-info"><div class="tag-row"><span>Career</span><span class="free-tag">FREE</span></div><h3>Career clarity and future planning</h3><p>Explore interests, choices and practical next steps.</p><button class="text-link" data-demo="Sample resource. Add your own lessons and materials from the admin dashboard.">View learning ↗</button></div></article>
+  </div>
+  <p class="section-note">Sample cards are placeholders. Your real courses, prices and access rules will appear after the database is connected and content is published.</p>
+</section>
+
+<section class="mentor-band" id="mentorship"><div><div class="eyebrow light">GUIDANCE THAT MOVES YOU FORWARD</div><h2>You don't have to<br>figure it all out alone.</h2><p>Connect with mentors for academic direction, exam planning, career conversations and personal development.</p><button class="btn btn-light" id="mentorJoin">Join as a student or mentor ↗</button></div><div class="mentor-visual"><div class="mentor-circle">AG</div><div class="mentor-caption"><b>Learn from people.</b><span>Grow through guidance.</span></div></div></section>
+
+<section class="section teacher-section" id="teachers"><div class="section-head"><div><div class="eyebrow">PERSONALISED LEARNING</div><h2>Find the right <em>teacher.</em></h2></div><p>Explore tutoring options for early learning, school subjects and competitive exam preparation.</p></div><div class="teacher-box"><div class="teacher-symbol">⌂</div><div><h3>Looking for a teacher for your child?</h3><p>Tell us the class, subject and learning needs. Teacher listings and booking will be enabled as verified educators join the platform.</p></div><button class="btn btn-primary" id="teacherRequest">Request a teacher</button></div></section>
+
+<section class="join-section" id="about"><div class="eyebrow">BE PART OF THE HUB</div><h2>Every great journey<br>begins with <em>one step.</em></h2><p>Join as a student to learn, or as a mentor to share your knowledge and experience.</p><div class="hero-actions"><button class="btn btn-primary btn-large" id="bottomJoin">Create your free account ↗</button><a class="btn btn-outline btn-large" href="https://t.me/" target="_blank" rel="noopener">Find us on Telegram</a></div></section>
+</main>
+
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">AG</span><span>AADIL GULZAR<small>LEARNING HUB</small></span></a><p>Learn • Connect • Grow • Achieve</p><div><a href="#explore">Explore</a><a href="#mentorship">Mentorship</a><a href="#teachers">Teachers</a><a href="mailto:hello@example.com">Contact</a><button id="adminLink" class="footer-admin">Admin</button></div><small class="copyright">© <span id="year"></span> Aadil Gulzar Learning Hub. Learning creates possibilities.</small></footer>
+
+<div class="modal-backdrop" id="authModal" aria-hidden="true"><div class="modal"><button class="modal-close" data-close>×</button><div class="eyebrow">JOIN THE LEARNING HUB</div><h2 id="authTitle">Your learning journey starts here.</h2><p class="modal-sub">Sign in with your mobile number or create an account.</p>
+  <div id="authStepOne"><label>Mobile number</label><div class="phone-input"><span>+91</span><input id="phoneInput" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number"></div><label>I want to join as</label><div class="role-choice"><button class="role-option selected" data-role="student">Student</button><button class="role-option" data-role="mentor">Mentor</button></div><label>Education / qualification <small>(optional)</small></label><input id="educationInput" class="full-input" placeholder="e.g. Class 12, NEET aspirant, Graduate"><button class="btn btn-primary full-btn" id="sendOtp">Send OTP</button><small class="form-hint">OTP delivery requires a configured SMS authentication provider.</small></div>
+  <div id="authStepTwo" hidden><label>Enter verification code</label><input id="otpInput" class="full-input otp-input" inputmode="numeric" maxlength="6" placeholder="Enter OTP"><button class="btn btn-primary full-btn" id="verifyOtp">Verify & continue</button><button class="text-link" id="backToPhone">← Change mobile number</button></div>
+  <div id="authMessage" class="auth-message" role="status"></div>
+</div></div>
+
+<div class="modal-backdrop" id="adminModal" aria-hidden="true"><div class="modal admin-modal"><button class="modal-close" data-close>×</button><div class="eyebrow">PRIVATE AREA</div><h2>Administrator sign in</h2><p class="modal-sub">Only the account assigned the admin role can manage this hub.</p><label>Admin email</label><input id="adminEmail" class="full-input" type="email" placeholder="Your verified admin email"><label>Password</label><input id="adminPassword" class="full-input" type="password" placeholder="Password"><button class="btn btn-primary full-btn" id="adminLogin">Sign in securely</button><div id="adminMessage" class="auth-message"></div></div></div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
